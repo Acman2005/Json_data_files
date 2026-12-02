@@ -1,7 +1,7 @@
 {
     "name": "Jason Thisbé",
     "address": "28 Pasternak Street Floreal, Mauritius",
-    "age": 10,
+    "age": 21,
     "schools": ["(Pre-)Primary School", "Secondary School", "University of Mauritius (UoM)"],
     "is_student": true,
     "image": "https://res.cloudinary.com/ibctxjyu/image/upload/Screenshot_2026-10-28_184250.png",
